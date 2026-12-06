@@ -151,3 +151,5 @@ Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 - 2026-11-05: fix(mcp): start the server when launched through the npm executable symlink while preserving direct launch and import-only behavior; add real stdio protocol regression coverage.
 
 - 2026-11-05: fix(security): require and resolve MCP SDK 1.32.2 to remove its reported advisories; preserve stdio protocol and launcher compatibility.
+
+- 2026-12-06: ci: check outgoing commit history in pull requests and merge groups with ShipGuard and Gitleaks.
